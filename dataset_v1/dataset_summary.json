@@ -1,0 +1,92 @@
+{
+  "n_core_test": 1500,
+  "n_toponym_masked": 200,
+  "n_total": 1700,
+  "states_covered": [
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "GA",
+    "ID",
+    "IN",
+    "KY",
+    "ME",
+    "MI",
+    "MO",
+    "MT",
+    "NC",
+    "NH",
+    "NM",
+    "NV",
+    "NY",
+    "OR",
+    "PA",
+    "SD",
+    "TN",
+    "UT",
+    "VT",
+    "WA",
+    "WV",
+    "WY"
+  ],
+  "n_states": 27,
+  "core_by_family": {
+    "point_elevation": 300,
+    "relative_slope": 250,
+    "landform_class": 250,
+    "water_flow_bearing": 250,
+    "line_of_sight": 250,
+    "min_ascent_route": 200
+  },
+  "core_by_split": {
+    "historical_unshaded": 900,
+    "modern_shaded": 600
+  },
+  "historical_quad_audit": {
+    "n_attempted": 301,
+    "n_evaluated": 301,
+    "pass_rate_le_1ci": 0.9767,
+    "n_kept_strict": 249,
+    "kept_median_err_ci": 0.121,
+    "kept_median_shift_m": 12.4
+  },
+  "modern_crop_audit": {
+    "n_attempted": 187,
+    "n_kept": 133
+  },
+  "qa_sheets": [
+    "dataset_v1/qa_sheets/qa_audit_sheet_1.png",
+    "dataset_v1/qa_sheets/qa_audit_sheet_2.png",
+    "dataset_v1/qa_sheets/qa_audit_sheet_3.png",
+    "dataset_v1/qa_sheets/qa_audit_sheet_4.png",
+    "dataset_v1/qa_sheets/qa_audit_sheet_5.png",
+    "dataset_v1/qa_sheets/qa_toponym_pairs.png"
+  ],
+  "elapsed_s": 1442.1,
+  "metric_quads_excluded": 3,
+  "parquet_shards": {
+    "test-00000-of-00004.parquet": 507.4,
+    "test-00001-of-00004.parquet": 399.3,
+    "test-00002-of-00004.parquet": 483.1,
+    "test-00003-of-00004.parquet": 483.9,
+    "toponym_masked-00000-of-00001.parquet": 362.9
+  },
+  "unique_crops_used": {
+    "total": 339,
+    "historical_unshaded": 209,
+    "modern_shaded": 130
+  },
+  "v1_1_quality_cleanup": {
+    "purged_htmc_crops_shift_snr_park": 49,
+    "replaced_core_items_total": 183,
+    "used_hist_median_err_ci": 0.112,
+    "used_hist_median_shift_m": 10.2,
+    "used_hist_max_shift_px": 22.47,
+    "used_hist_min_snr": 3.0,
+    "toponym_masked_mean_tokens": 17.5,
+    "toponym_masked_median_tokens": 13.0,
+    "toponym_masking_engine": "macos_vision_5angle+tesseract_banner"
+  }
+}

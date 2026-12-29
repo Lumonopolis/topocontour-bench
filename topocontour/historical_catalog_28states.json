@@ -1,0 +1,1522 @@
+[
+  {
+    "state": "AL",
+    "quad_name": "Addison_303075",
+    "year": 2000,
+    "size_mb": 13.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AL/AL_Addison_303075_2000_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AL",
+    "quad_name": "Arley_303145",
+    "year": 2000,
+    "size_mb": 13.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AL/AL_Arley_303145_2000_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AL",
+    "quad_name": "Adamsville_303069",
+    "year": 1993,
+    "size_mb": 14.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AL/AL_Adamsville_303069_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AL",
+    "quad_name": "Alma_303100",
+    "year": 1983,
+    "size_mb": 14.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AL/AL_Alma_303100_1983_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AL",
+    "quad_name": "Abernant_303067",
+    "year": 1980,
+    "size_mb": 10.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AL/AL_Abernant_303067_1980_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AL",
+    "quad_name": "Alabaster_303080",
+    "year": 1980,
+    "size_mb": 10.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AL/AL_Alabaster_303080_1980_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AR",
+    "quad_name": "Alexander_257854",
+    "year": 1994,
+    "size_mb": 14.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AR/AR_Alexander_257854_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AR",
+    "quad_name": "Adona_257843",
+    "year": 1989,
+    "size_mb": 10.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AR/AR_Adona_257843_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AR",
+    "quad_name": "Atkins_310335",
+    "year": 1989,
+    "size_mb": 10.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AR/AR_Atkins_310335_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AR",
+    "quad_name": "Abbott_257835",
+    "year": 1987,
+    "size_mb": 10.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AR/AR_Abbott_257835_1987_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AR",
+    "quad_name": "Alma_257860",
+    "year": 1987,
+    "size_mb": 9.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AR/AR_Alma_257860_1987_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AR",
+    "quad_name": "Alexander_257853",
+    "year": 1986,
+    "size_mb": 13.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AR/AR_Alexander_257853_1986_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AZ",
+    "quad_name": "Alma Mesa_310252",
+    "year": 2005,
+    "size_mb": 11.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AZ/AZ_Alma Mesa_310252_2005_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AZ",
+    "quad_name": "Adams Mesa_310210",
+    "year": 2004,
+    "size_mb": 10.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AZ/AZ_Adams Mesa_310210_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AZ",
+    "quad_name": "Alamo Spring_310247",
+    "year": 2004,
+    "size_mb": 10.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AZ/AZ_Alamo Spring_310247_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AZ",
+    "quad_name": "Amado_310257",
+    "year": 2004,
+    "size_mb": 10.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AZ/AZ_Amado_310257_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AZ",
+    "quad_name": "Alma Mesa_310251",
+    "year": 1997,
+    "size_mb": 12.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AZ/AZ_Alma Mesa_310251_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "AZ",
+    "quad_name": "Alpine_310254",
+    "year": 1997,
+    "size_mb": 13.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/AZ/AZ_Alpine_310254_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CA",
+    "quad_name": "Ackerson Mountain_100350",
+    "year": 2001,
+    "size_mb": 11.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Ackerson Mountain_100350_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CA",
+    "quad_name": "Acolita_100348",
+    "year": 1998,
+    "size_mb": 10.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Acolita_100348_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CA",
+    "quad_name": "Aetna Springs_100335",
+    "year": 1998,
+    "size_mb": 12.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Aetna Springs_100335_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CA",
+    "quad_name": "Agua Caliente Springs_287823",
+    "year": 1997,
+    "size_mb": 9.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Agua Caliente Springs_287823_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CA",
+    "quad_name": "Acton_287780",
+    "year": 1995,
+    "size_mb": 12.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Acton_287780_1995_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CA",
+    "quad_name": "Aberdeen_100353",
+    "year": 1994,
+    "size_mb": 13.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Aberdeen_100353_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CO",
+    "quad_name": "Almont_232084",
+    "year": 2001,
+    "size_mb": 9.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CO/CO_Almont_232084_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CO",
+    "quad_name": "Andrix_232099",
+    "year": 1996,
+    "size_mb": 10.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CO/CO_Andrix_232099_1996_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CO",
+    "quad_name": "Agate Mountain_232064",
+    "year": 1994,
+    "size_mb": 7.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CO/CO_Agate Mountain_232064_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CO",
+    "quad_name": "Alma_232080",
+    "year": 1994,
+    "size_mb": 13.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CO/CO_Alma_232080_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CO",
+    "quad_name": "Anderson Mesa_232098",
+    "year": 1994,
+    "size_mb": 13.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CO/CO_Anderson Mesa_232098_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "CO",
+    "quad_name": "Agate Mountain_400015",
+    "year": 1983,
+    "size_mb": 5.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/CO/CO_Agate Mountain_400015_1983_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "GA",
+    "quad_name": "Macclenny NW_347303",
+    "year": 2006,
+    "size_mb": 9.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/GA/FL_Macclenny NW_347303_2006_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "GA",
+    "quad_name": "Athens East_244931",
+    "year": 1998,
+    "size_mb": 11.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/GA/GA_Athens East_244931_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "GA",
+    "quad_name": "Athens West_244935",
+    "year": 1998,
+    "size_mb": 12.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/GA/GA_Athens West_244935_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "GA",
+    "quad_name": "Albany West_244880",
+    "year": 1997,
+    "size_mb": 12.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/GA/GA_Albany West_244880_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "GA",
+    "quad_name": "Allatoona Dam_244888",
+    "year": 1997,
+    "size_mb": 14.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/GA/GA_Allatoona Dam_244888_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "GA",
+    "quad_name": "Miccosukee NE_347478",
+    "year": 1994,
+    "size_mb": 10.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/GA/FL_Miccosukee NE_347478_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ID",
+    "quad_name": "Alexander_235048",
+    "year": 2005,
+    "size_mb": 9.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ID/ID_Alexander_235048_2005_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ID",
+    "quad_name": "Acorn Butte_235026",
+    "year": 2004,
+    "size_mb": 9.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ID/ID_Acorn Butte_235026_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ID",
+    "quad_name": "Advent Gulch_235032",
+    "year": 2004,
+    "size_mb": 10.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ID/ID_Advent Gulch_235032_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ID",
+    "quad_name": "Almo_235058",
+    "year": 2001,
+    "size_mb": 9.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ID/ID_Almo_235058_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ID",
+    "quad_name": "Allan Mountain_235054",
+    "year": 1998,
+    "size_mb": 12.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ID/ID_Allan Mountain_235054_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ID",
+    "quad_name": "Arctic Point_235109",
+    "year": 1998,
+    "size_mb": 8.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ID/ID_Arctic Point_235109_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "IN",
+    "quad_name": "Alton_156645",
+    "year": 1993,
+    "size_mb": 15.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Alton_156645_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "IN",
+    "quad_name": "Angola East_156651",
+    "year": 1993,
+    "size_mb": 9.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Angola East_156651_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "IN",
+    "quad_name": "Ashley_156657",
+    "year": 1993,
+    "size_mb": 8.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Ashley_156657_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "IN",
+    "quad_name": "Angola West_156652",
+    "year": 1992,
+    "size_mb": 11.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Angola West_156652_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "IN",
+    "quad_name": "Angola West_156653",
+    "year": 1992,
+    "size_mb": 10.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Angola West_156653_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "IN",
+    "quad_name": "Dyer_307454",
+    "year": 1990,
+    "size_mb": 8.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IL_Dyer_307454_1990_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "KY",
+    "quad_name": "Bandana_708116",
+    "year": 1982,
+    "size_mb": 9.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Bandana_708116_1982_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "KY",
+    "quad_name": "Alexandria_708060",
+    "year": 1981,
+    "size_mb": 15.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Alexandria_708060_1981_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "KY",
+    "quad_name": "Alexandria_708061",
+    "year": 1981,
+    "size_mb": 12.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Alexandria_708061_1981_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "KY",
+    "quad_name": "Anchorage_708072",
+    "year": 1981,
+    "size_mb": 13.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Anchorage_708072_1981_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "KY",
+    "quad_name": "Anchorage_708073",
+    "year": 1981,
+    "size_mb": 12.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Anchorage_708073_1981_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "KY",
+    "quad_name": "Ano_708081",
+    "year": 1979,
+    "size_mb": 13.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Ano_708081_1979_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ME",
+    "quad_name": "Attean Pond_104879",
+    "year": 1997,
+    "size_mb": 9.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ME/ME_Attean Pond_104879_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ME",
+    "quad_name": "Alder Brook_104862",
+    "year": 1989,
+    "size_mb": 7.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ME/ME_Alder Brook_104862_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ME",
+    "quad_name": "Allagash Lake_104865",
+    "year": 1989,
+    "size_mb": 8.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ME/ME_Allagash Lake_104865_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ME",
+    "quad_name": "Allagash Lake_460083",
+    "year": 1989,
+    "size_mb": 6.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ME/ME_Allagash Lake_460083_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ME",
+    "quad_name": "Allagash Pond_104866",
+    "year": 1989,
+    "size_mb": 7.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ME/ME_Allagash Pond_104866_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "ME",
+    "quad_name": "Athens_104878",
+    "year": 1989,
+    "size_mb": 10.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/ME/ME_Athens_104878_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MI",
+    "quad_name": "Aldridge Creek_275501",
+    "year": 1999,
+    "size_mb": 9.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MI/MI_Aldridge Creek_275501_1999_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MI",
+    "quad_name": "Adair_275469",
+    "year": 1991,
+    "size_mb": 7.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MI/MI_Adair_275469_1991_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MI",
+    "quad_name": "Allenton_275519",
+    "year": 1991,
+    "size_mb": 6.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MI/MI_Allenton_275519_1991_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MI",
+    "quad_name": "Almont_275525",
+    "year": 1991,
+    "size_mb": 8.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MI/MI_Almont_275525_1991_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MI",
+    "quad_name": "Armada_275551",
+    "year": 1991,
+    "size_mb": 7.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MI/MI_Armada_275551_1991_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MI",
+    "quad_name": "Anderson Lake_275532",
+    "year": 1989,
+    "size_mb": 8.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MI/MI_Anderson Lake_275532_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MO",
+    "quad_name": "Altenburg_321838",
+    "year": 1994,
+    "size_mb": 9.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Altenburg_321838_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MO",
+    "quad_name": "Altenburg_321839",
+    "year": 1994,
+    "size_mb": 9.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Altenburg_321839_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MO",
+    "quad_name": "Annada_321850",
+    "year": 1993,
+    "size_mb": 8.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Annada_321850_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MO",
+    "quad_name": "Ashburn_321881",
+    "year": 1993,
+    "size_mb": 9.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Ashburn_321881_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MO",
+    "quad_name": "Anutt_321858",
+    "year": 1992,
+    "size_mb": 10.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Anutt_321858_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MO",
+    "quad_name": "Arnica_321874",
+    "year": 1991,
+    "size_mb": 12.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Arnica_321874_1991_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MT",
+    "quad_name": "Amelong Creek_262117",
+    "year": 2000,
+    "size_mb": 11.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MT/MT_Amelong Creek_262117_2000_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MT",
+    "quad_name": "Alberton_262089",
+    "year": 1999,
+    "size_mb": 11.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MT/MT_Alberton_262089_1999_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MT",
+    "quad_name": "Alta_262112",
+    "year": 1998,
+    "size_mb": 11.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MT/MT_Alta_262112_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MT",
+    "quad_name": "Ajax Ranch_262084",
+    "year": 1997,
+    "size_mb": 6.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MT/MT_Ajax Ranch_262084_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MT",
+    "quad_name": "Alexander Mountain_262098",
+    "year": 1997,
+    "size_mb": 12.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MT/MT_Alexander Mountain_262098_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "MT",
+    "quad_name": "Antelope Peak_262149",
+    "year": 1997,
+    "size_mb": 9.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MT/MT_Antelope Peak_262149_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NC",
+    "quad_name": "Anderson_161848",
+    "year": 2002,
+    "size_mb": 11.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NC/NC_Anderson_161848_2002_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NC",
+    "quad_name": "Apex_161860",
+    "year": 2002,
+    "size_mb": 13.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NC/NC_Apex_161860_2002_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NC",
+    "quad_name": "Aquadale_161862",
+    "year": 2002,
+    "size_mb": 14.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NC/NC_Aquadale_161862_2002_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NC",
+    "quad_name": "Autryville_161877",
+    "year": 2002,
+    "size_mb": 7.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NC/NC_Autryville_161877_2002_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NC",
+    "quad_name": "Asheboro_161864",
+    "year": 1994,
+    "size_mb": 15.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NC/NC_Asheboro_161864_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NC",
+    "quad_name": "Ashford_161871",
+    "year": 1994,
+    "size_mb": 14.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NC/NC_Ashford_161871_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NH",
+    "quad_name": "Ashland_329469",
+    "year": 2000,
+    "size_mb": 11.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NH/NH_Ashland_329469_2000_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NH",
+    "quad_name": "Bristol_329491",
+    "year": 2000,
+    "size_mb": 11.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NH/NH_Bristol_329491_2000_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NH",
+    "quad_name": "Alstead_329462",
+    "year": 1998,
+    "size_mb": 10.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NH/NH_Alstead_329462_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NH",
+    "quad_name": "Andover_329466",
+    "year": 1998,
+    "size_mb": 11.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NH/NH_Andover_329466_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NH",
+    "quad_name": "Bradford_329489",
+    "year": 1998,
+    "size_mb": 10.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NH/NH_Bradford_329489_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NH",
+    "quad_name": "Somersworth_102977",
+    "year": 1998,
+    "size_mb": 8.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NH/ME_Somersworth_102977_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NM",
+    "quad_name": "Alameda_193690",
+    "year": 2006,
+    "size_mb": 12.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NM/NM_Alameda_193690_2006_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NM",
+    "quad_name": "Alamogordo North_193692",
+    "year": 2004,
+    "size_mb": 10.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NM/NM_Alamogordo North_193692_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NM",
+    "quad_name": "Alamogordo South_193693",
+    "year": 2004,
+    "size_mb": 9.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NM/NM_Alamogordo South_193693_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NM",
+    "quad_name": "Agua Fria_193687",
+    "year": 2002,
+    "size_mb": 11.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NM/NM_Agua Fria_193687_2002_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NM",
+    "quad_name": "Abbott Lake_193659",
+    "year": 1998,
+    "size_mb": 8.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NM/NM_Abbott Lake_193659_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NM",
+    "quad_name": "Abbott_193660",
+    "year": 1998,
+    "size_mb": 8.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NM/NM_Abbott_193660_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NV",
+    "quad_name": "Anchorite Hills_317988",
+    "year": 1994,
+    "size_mb": 9.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NV/NV_Anchorite Hills_317988_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NV",
+    "quad_name": "Alder Creek Ranch_317975",
+    "year": 1990,
+    "size_mb": 6.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NV/NV_Alder Creek Ranch_317975_1990_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NV",
+    "quad_name": "Alkali Peak_317980",
+    "year": 1990,
+    "size_mb": 10.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NV/NV_Alkali Peak_317980_1990_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NV",
+    "quad_name": "Antelope Mountain_317994",
+    "year": 1990,
+    "size_mb": 10.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NV/NV_Antelope Mountain_317994_1990_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NV",
+    "quad_name": "Antelope Peak_317995",
+    "year": 1990,
+    "size_mb": 9.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NV/NV_Antelope Peak_317995_1990_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NV",
+    "quad_name": "Aurora_318020",
+    "year": 1989,
+    "size_mb": 9.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NV/NV_Aurora_318020_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NY",
+    "quad_name": "Albany_137061",
+    "year": 1994,
+    "size_mb": 13.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Albany_137061_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NY",
+    "quad_name": "Albany_136558",
+    "year": 1978,
+    "size_mb": 13.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Albany_136558_1978_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "NY",
+    "quad_name": "Albert Marsh_136560",
+    "year": 1970,
+    "size_mb": 8.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Albert Marsh_136560_1970_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "OR",
+    "quad_name": "Homestead_236518",
+    "year": 2004,
+    "size_mb": 13.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/OR/ID_Homestead_236518_2004_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "OR",
+    "quad_name": "Alsup Mountain_278829",
+    "year": 1999,
+    "size_mb": 10.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/OR/OR_Alsup Mountain_278829_1999_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "OR",
+    "quad_name": "Abbott Butte_278779",
+    "year": 1998,
+    "size_mb": 12.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/OR/OR_Abbott Butte_278779_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "OR",
+    "quad_name": "Acker Rock_278781",
+    "year": 1998,
+    "size_mb": 13.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/OR/OR_Acker Rock_278781_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "OR",
+    "quad_name": "Agency Lake_278793",
+    "year": 1998,
+    "size_mb": 8.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/OR/OR_Agency Lake_278793_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "OR",
+    "quad_name": "Agness_278795",
+    "year": 1998,
+    "size_mb": 13.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/OR/OR_Agness_278795_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "PA",
+    "quad_name": "Abbottstown_223357",
+    "year": 1999,
+    "size_mb": 9.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Abbottstown_223357_1999_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "PA",
+    "quad_name": "Airville_223362",
+    "year": 1999,
+    "size_mb": 10.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Airville_223362_1999_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "PA",
+    "quad_name": "Aldenville_223364",
+    "year": 1994,
+    "size_mb": 11.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Aldenville_223364_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "PA",
+    "quad_name": "Alexandria_223365",
+    "year": 1994,
+    "size_mb": 13.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Alexandria_223365_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "PA",
+    "quad_name": "Airville_223359",
+    "year": 1992,
+    "size_mb": 10.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Airville_223359_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "PA",
+    "quad_name": "Alfarata_167923",
+    "year": 1977,
+    "size_mb": 11.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Alfarata_167923_1977_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "SD",
+    "quad_name": "Cow Butte NE_283757",
+    "year": 1998,
+    "size_mb": 10.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/SD/ND_Cow Butte NE_283757_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "SD",
+    "quad_name": "Burbank_315931",
+    "year": 1994,
+    "size_mb": 8.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/SD/NE_Burbank_315931_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "SD",
+    "quad_name": "Alkali Creek West_342647",
+    "year": 1978,
+    "size_mb": 5.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/SD/SD_Alkali Creek West_342647_1978_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "SD",
+    "quad_name": "Antelope Creek West_342665",
+    "year": 1977,
+    "size_mb": 5.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/SD/SD_Antelope Creek West_342665_1977_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "SD",
+    "quad_name": "Cow Butte NE_283756",
+    "year": 1974,
+    "size_mb": 7.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/SD/ND_Cow Butte NE_283756_1974_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "SD",
+    "quad_name": "Alpena_342651",
+    "year": 1973,
+    "size_mb": 6.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/SD/SD_Alpena_342651_1973_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "TN",
+    "quad_name": "Antioch_143590",
+    "year": 1999,
+    "size_mb": 13.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Antioch_143590_1999_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "TN",
+    "quad_name": "Altamont_143574",
+    "year": 1997,
+    "size_mb": 11.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Altamont_143574_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "TN",
+    "quad_name": "Avondale_143639",
+    "year": 1979,
+    "size_mb": 15.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Avondale_143639_1979_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "TN",
+    "quad_name": "Caruthersville SE_322214",
+    "year": 1971,
+    "size_mb": 5.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/MO_Caruthersville SE_322214_1971_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "TN",
+    "quad_name": "Mooring_323561",
+    "year": 1971,
+    "size_mb": 8.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/MO_Mooring_323561_1971_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "UT",
+    "quad_name": "Angle_247915",
+    "year": 2002,
+    "size_mb": 9.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/UT/UT_Angle_247915_2002_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "UT",
+    "quad_name": "Abajo Peak_247861",
+    "year": 2001,
+    "size_mb": 13.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/UT/UT_Abajo Peak_247861_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "UT",
+    "quad_name": "Abes Knoll_247873",
+    "year": 2001,
+    "size_mb": 10.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/UT/UT_Abes Knoll_247873_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "UT",
+    "quad_name": "Acord Lakes_247882",
+    "year": 2001,
+    "size_mb": 12.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/UT/UT_Acord Lakes_247882_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "UT",
+    "quad_name": "Annabella_247917",
+    "year": 2001,
+    "size_mb": 10.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/UT/UT_Annabella_247917_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "UT",
+    "quad_name": "Antelope Range_247934",
+    "year": 2001,
+    "size_mb": 10.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/UT/UT_Antelope Range_247934_2001_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VA",
+    "quad_name": "Achilles_183873",
+    "year": 1983,
+    "size_mb": 10.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Achilles_183873_1983_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VA",
+    "quad_name": "Achilles_183874",
+    "year": 1983,
+    "size_mb": 10.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Achilles_183874_1983_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VA",
+    "quad_name": "Mathias Point_256577",
+    "year": 1982,
+    "size_mb": 11.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/MD_Mathias Point_256577_1982_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VA",
+    "quad_name": "Alberene_183879",
+    "year": 1979,
+    "size_mb": 12.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Alberene_183879_1979_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VA",
+    "quad_name": "Accomac_183863",
+    "year": 1978,
+    "size_mb": 11.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Accomac_183863_1978_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VT",
+    "quad_name": "Bellows Falls_337305",
+    "year": 1998,
+    "size_mb": 11.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VT/VT_Bellows Falls_337305_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VT",
+    "quad_name": "Arlington_337293",
+    "year": 1997,
+    "size_mb": 15.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VT/VT_Arlington_337293_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VT",
+    "quad_name": "Bennington_337309",
+    "year": 1997,
+    "size_mb": 14.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VT/VT_Bennington_337309_1997_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VT",
+    "quad_name": "Averill_337297",
+    "year": 1995,
+    "size_mb": 10.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VT/VT_Averill_337297_1995_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VT",
+    "quad_name": "West Pawlet_137011",
+    "year": 1995,
+    "size_mb": 13.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VT/NY_West Pawlet_137011_1995_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "VT",
+    "quad_name": "Averill_337295",
+    "year": 1989,
+    "size_mb": 10.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/VT/VT_Averill_337295_1989_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WA",
+    "quad_name": "Alger_239789",
+    "year": 1998,
+    "size_mb": 9.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WA/WA_Alger_239789_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WA",
+    "quad_name": "Anacortes North_239807",
+    "year": 1998,
+    "size_mb": 9.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WA/WA_Anacortes North_239807_1998_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WA",
+    "quad_name": "Abercrombie Mtn_239721",
+    "year": 1992,
+    "size_mb": 11.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WA/WA_Abercrombie Mtn_239721_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WA",
+    "quad_name": "Addy Mountain_239735",
+    "year": 1992,
+    "size_mb": 9.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WA/WA_Addy Mountain_239735_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WA",
+    "quad_name": "Addy_239741",
+    "year": 1992,
+    "size_mb": 10.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WA/WA_Addy_239741_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WA",
+    "quad_name": "Aladdin Mtn_239769",
+    "year": 1992,
+    "size_mb": 11.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WA/WA_Aladdin Mtn_239769_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WV",
+    "quad_name": "Amherstdale_700305",
+    "year": 1996,
+    "size_mb": 12.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WV/WV_Amherstdale_700305_1996_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WV",
+    "quad_name": "Adolph_700290",
+    "year": 1995,
+    "size_mb": 12.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WV/WV_Adolph_700290_1995_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WV",
+    "quad_name": "Alvon_700302",
+    "year": 1995,
+    "size_mb": 14.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WV/WV_Alvon_700302_1995_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WV",
+    "quad_name": "Belmont_700384",
+    "year": 1994,
+    "size_mb": 15.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WV/OH_Belmont_700384_1994_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WV",
+    "quad_name": "Adolph_700291",
+    "year": 1977,
+    "size_mb": 8.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WV/WV_Adolph_700291_1977_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WV",
+    "quad_name": "Alton_700298",
+    "year": 1977,
+    "size_mb": 9.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WV/WV_Alton_700298_1977_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WY",
+    "quad_name": "Angle Mountain_338260",
+    "year": 1996,
+    "size_mb": 11.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WY/WY_Angle Mountain_338260_1996_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WY",
+    "quad_name": "Allen Draw_338246",
+    "year": 1993,
+    "size_mb": 10.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WY/WY_Allen Draw_338246_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WY",
+    "quad_name": "Allen Draw_338247",
+    "year": 1993,
+    "size_mb": 10.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WY/WY_Allen Draw_338247_1993_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WY",
+    "quad_name": "Albany_338239",
+    "year": 1992,
+    "size_mb": 9.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WY/WY_Albany_338239_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "WY",
+    "quad_name": "Arlington_338305",
+    "year": 1992,
+    "size_mb": 13.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/WY/WY_Arlington_338305_1992_24000_geo.tif",
+    "karst": false
+  },
+  {
+    "state": "KY",
+    "quad_name": "Park City_709508",
+    "year": 1973,
+    "size_mb": 11.3,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Park City_709508_1973_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Park City_709509",
+    "year": 1966,
+    "size_mb": 13.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Park City_709509_1966_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Rhoda_709610",
+    "year": 1965,
+    "size_mb": 11.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Rhoda_709610_1965_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Rhoda_803928",
+    "year": 1965,
+    "size_mb": 11.0,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Rhoda_803928_1965_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Smiths Grove_709776",
+    "year": 1966,
+    "size_mb": 13.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Smiths Grove_709776_1966_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Smiths Grove_709777",
+    "year": 1966,
+    "size_mb": 11.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Smiths Grove_709777_1966_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Bristow_803363",
+    "year": 1965,
+    "size_mb": 12.2,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Bristow_803363_1965_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Bristow_708231",
+    "year": 1965,
+    "size_mb": 12.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Bristow_708231_1965_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Glasgow North_708725",
+    "year": 1973,
+    "size_mb": 14.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Glasgow North_708725_1973_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Glasgow North_708726",
+    "year": 1973,
+    "size_mb": 14.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Glasgow North_708726_1973_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Bowling Green North_708214",
+    "year": 1993,
+    "size_mb": 12.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Bowling Green North_708214_1993_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Bowling Green South_708218",
+    "year": 1993,
+    "size_mb": 11.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Bowling Green South_708218_1993_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Munfordville_709353",
+    "year": 1966,
+    "size_mb": 13.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Munfordville_709353_1966_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Elizabethtown_708582",
+    "year": 1991,
+    "size_mb": 10.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Elizabethtown_708582_1991_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "KY",
+    "quad_name": "Elizabethtown_708583",
+    "year": 1967,
+    "size_mb": 11.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/KY/KY_Elizabethtown_708583_1967_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "IN",
+    "quad_name": "Mitchell_156004",
+    "year": 2000,
+    "size_mb": 13.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Mitchell_156004_2000_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "IN",
+    "quad_name": "Bedford West_156673",
+    "year": 1993,
+    "size_mb": 16.5,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Bedford West_156673_1993_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "IN",
+    "quad_name": "Bedford West_159549",
+    "year": 1979,
+    "size_mb": 12.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Bedford West_159549_1979_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "IN",
+    "quad_name": "Paoli_159355",
+    "year": 1993,
+    "size_mb": 15.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Paoli_159355_1993_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "IN",
+    "quad_name": "Paoli_160818",
+    "year": 1970,
+    "size_mb": 13.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Paoli_160818_1970_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "IN",
+    "quad_name": "Corydon East_159683",
+    "year": 1966,
+    "size_mb": 13.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Corydon East_159683_1966_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "IN",
+    "quad_name": "Corydon East_156775",
+    "year": 1966,
+    "size_mb": 13.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/IN/IN_Corydon East_156775_1966_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "TN",
+    "quad_name": "Crossville_149644",
+    "year": 1982,
+    "size_mb": 11.6,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Crossville_149644_1982_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "TN",
+    "quad_name": "Crossville_149643",
+    "year": 1982,
+    "size_mb": 10.9,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Crossville_149643_1982_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "MO",
+    "quad_name": "West Plains_324500",
+    "year": 1983,
+    "size_mb": 11.1,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_West Plains_324500_1983_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "MO",
+    "quad_name": "West Plains SE_324502",
+    "year": 1976,
+    "size_mb": 12.4,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_West Plains SE_324502_1976_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "MO",
+    "quad_name": "Rolla_324040",
+    "year": 2004,
+    "size_mb": 13.8,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Rolla_324040_2004_24000_geo.tif",
+    "karst": true
+  },
+  {
+    "state": "MO",
+    "quad_name": "Rolla_324039",
+    "year": 1992,
+    "size_mb": 13.7,
+    "s3_key": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/MO/MO_Rolla_324039_1992_24000_geo.tif",
+    "karst": true
+  }
+]

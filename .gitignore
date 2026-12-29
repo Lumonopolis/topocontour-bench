@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+topocontour/_vision_ocr_bin
+pilot_out/images/
+pilot_out/*.zip
+dataset_v1/images/
+dataset_v1/hf_dataset/data/*.parquet
+dataset_v1/qa_sheets/*.png
+dataset_v1/eval_results/*.partial.json

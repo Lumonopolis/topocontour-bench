@@ -1,0 +1,837 @@
+{
+  "benchmark": "TopoContour-Bench",
+  "kaggle_private_task": "topocontour-v1-eval60",
+  "kaggle_private_dataset": "topocontour-bench-v1-eval60",
+  "max_tokens": 16384,
+  "temperature": 0,
+  "image_transport": "lossless_native_png",
+  "split": {
+    "total": 60,
+    "historical_unshaded": 36,
+    "modern_shaded": 24
+  },
+  "eval_4model_subtotal_usd": 0.958194,
+  "models": [
+    {
+      "benchmark": "TopoContour-Bench",
+      "mode": "eval60",
+      "model": "anthropic/claude-sonnet-5-5@default",
+      "requested_model": "anthropic/claude-sonnet-5-5@default",
+      "actual_model": "anthropic/claude-sonnet-5-5@default",
+      "max_tokens": 16384,
+      "n_total": 60,
+      "overall": {
+        "n": 60,
+        "parse_rate": 1.0,
+        "accuracy": 0.7667,
+        "relaxed_accuracy": 0.85
+      },
+      "by_split": {
+        "historical_unshaded": {
+          "n": 36,
+          "parse_rate": 1.0,
+          "accuracy": 0.75,
+          "relaxed_accuracy": 0.8333
+        },
+        "modern_shaded": {
+          "n": 24,
+          "parse_rate": 1.0,
+          "accuracy": 0.7917,
+          "relaxed_accuracy": 0.875
+        }
+      },
+      "by_family": {
+        "landform_class": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.5,
+          "relaxed_accuracy": 0.5
+        },
+        "line_of_sight": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.8,
+          "relaxed_accuracy": 0.8
+        },
+        "min_ascent_route": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 1.0,
+          "relaxed_accuracy": 1.0
+        },
+        "point_elevation": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.6,
+          "relaxed_accuracy": 0.9
+        },
+        "relative_slope": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.9,
+          "relaxed_accuracy": 0.9
+        },
+        "water_flow_bearing": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.8,
+          "relaxed_accuracy": 1.0
+        }
+      },
+      "point_elevation_mae_ft": 31.11,
+      "total_input_tokens": 89110,
+      "total_output_tokens": 40761,
+      "total_cost_usd": 0.58583,
+      "cost_per_item_usd": 0.009764,
+      "elapsed_s": 110.4,
+      "kaggle_slug": "claude-sonnet-5-5-default",
+      "truncations": 0,
+      "errors": 0
+    },
+    {
+      "benchmark": "TopoContour-Bench",
+      "mode": "eval60",
+      "model": "anthropic/claude-haiku-5-5",
+      "requested_model": "anthropic/claude-haiku-5-5",
+      "actual_model": "anthropic/claude-haiku-5-5",
+      "max_tokens": 16384,
+      "n_total": 60,
+      "overall": {
+        "n": 60,
+        "parse_rate": 1.0,
+        "accuracy": 0.55,
+        "relaxed_accuracy": 0.6167
+      },
+      "by_split": {
+        "historical_unshaded": {
+          "n": 36,
+          "parse_rate": 1.0,
+          "accuracy": 0.4444,
+          "relaxed_accuracy": 0.5
+        },
+        "modern_shaded": {
+          "n": 24,
+          "parse_rate": 1.0,
+          "accuracy": 0.7083,
+          "relaxed_accuracy": 0.7917
+        }
+      },
+      "by_family": {
+        "landform_class": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.5,
+          "relaxed_accuracy": 0.5
+        },
+        "line_of_sight": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.7,
+          "relaxed_accuracy": 0.7
+        },
+        "min_ascent_route": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.6,
+          "relaxed_accuracy": 0.6
+        },
+        "point_elevation": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.4,
+          "relaxed_accuracy": 0.6
+        },
+        "relative_slope": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.7,
+          "relaxed_accuracy": 0.7
+        },
+        "water_flow_bearing": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.4,
+          "relaxed_accuracy": 0.6
+        }
+      },
+      "point_elevation_mae_ft": 34.17,
+      "total_input_tokens": 89110,
+      "total_output_tokens": 56414,
+      "total_cost_usd": 0.037118,
+      "cost_per_item_usd": 0.000619,
+      "elapsed_s": 94.2,
+      "kaggle_slug": "claude-haiku-5-5",
+      "truncations": 0,
+      "errors": 0
+    },
+    {
+      "benchmark": "TopoContour-Bench",
+      "mode": "eval60",
+      "model": "google/gemma-4-31b",
+      "requested_model": "google/gemma-4-31b",
+      "actual_model": "google/gemma-4-31b",
+      "max_tokens": 16384,
+      "n_total": 60,
+      "overall": {
+        "n": 60,
+        "parse_rate": 1.0,
+        "accuracy": 0.4667,
+        "relaxed_accuracy": 0.6167
+      },
+      "by_split": {
+        "historical_unshaded": {
+          "n": 36,
+          "parse_rate": 1.0,
+          "accuracy": 0.4444,
+          "relaxed_accuracy": 0.5556
+        },
+        "modern_shaded": {
+          "n": 24,
+          "parse_rate": 1.0,
+          "accuracy": 0.5,
+          "relaxed_accuracy": 0.7083
+        }
+      },
+      "by_family": {
+        "landform_class": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.5,
+          "relaxed_accuracy": 0.5
+        },
+        "line_of_sight": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.8,
+          "relaxed_accuracy": 0.8
+        },
+        "min_ascent_route": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.1,
+          "relaxed_accuracy": 0.1
+        },
+        "point_elevation": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.1,
+          "relaxed_accuracy": 0.5
+        },
+        "relative_slope": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 1.0,
+          "relaxed_accuracy": 1.0
+        },
+        "water_flow_bearing": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.3,
+          "relaxed_accuracy": 0.8
+        }
+      },
+      "point_elevation_mae_ft": 54.85,
+      "total_input_tokens": 19749,
+      "total_output_tokens": 155382,
+      "total_cost_usd": 0.096192,
+      "cost_per_item_usd": 0.001603,
+      "elapsed_s": 1003.6,
+      "kaggle_slug": "gemma-4-31b-it",
+      "truncations": 0,
+      "errors": 0
+    },
+    {
+      "benchmark": "TopoContour-Bench",
+      "mode": "eval60",
+      "model": "google/gemma-4-26b-a4b",
+      "requested_model": "google/gemma-4-26b-a4b",
+      "actual_model": "google/gemma-4-26b-a4b",
+      "max_tokens": 16384,
+      "n_total": 60,
+      "overall": {
+        "n": 60,
+        "parse_rate": 0.95,
+        "accuracy": 0.4667,
+        "relaxed_accuracy": 0.5833
+      },
+      "by_split": {
+        "historical_unshaded": {
+          "n": 36,
+          "parse_rate": 0.9444,
+          "accuracy": 0.3889,
+          "relaxed_accuracy": 0.5278
+        },
+        "modern_shaded": {
+          "n": 24,
+          "parse_rate": 0.9583,
+          "accuracy": 0.5833,
+          "relaxed_accuracy": 0.6667
+        }
+      },
+      "by_family": {
+        "landform_class": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.7,
+          "relaxed_accuracy": 0.7
+        },
+        "line_of_sight": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.7,
+          "relaxed_accuracy": 0.7
+        },
+        "min_ascent_route": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.1,
+          "relaxed_accuracy": 0.1
+        },
+        "point_elevation": {
+          "n": 10,
+          "parse_rate": 0.8,
+          "accuracy": 0.1,
+          "relaxed_accuracy": 0.5
+        },
+        "relative_slope": {
+          "n": 10,
+          "parse_rate": 1.0,
+          "accuracy": 0.9,
+          "relaxed_accuracy": 0.9
+        },
+        "water_flow_bearing": {
+          "n": 10,
+          "parse_rate": 0.9,
+          "accuracy": 0.3,
+          "relaxed_accuracy": 0.6
+        }
+      },
+      "point_elevation_mae_ft": 52.66,
+      "total_input_tokens": 19749,
+      "total_output_tokens": 393486,
+      "total_cost_usd": 0.239054,
+      "cost_per_item_usd": 0.003984,
+      "elapsed_s": 1794.2,
+      "kaggle_slug": "gemma-4-26b-a4b-it",
+      "truncations": 3,
+      "errors": 0
+    }
+  ],
+  "modellab_forensics": {
+    "passed": false,
+    "findings": [
+      {
+        "model": "anthropic/claude-haiku-5-5",
+        "kind": "choice_slot_bias",
+        "class": "peak",
+        "pred_share": 0.9,
+        "target_share": 0.4,
+        "delta": 0.5,
+        "p_value": 0.0033554432000000058,
+        "family": "landform_class",
+        "detail": "[landform_class] choice bias toward 'peak': predicted 90.0% vs target 40.0% (p=3.36e-03)"
+      },
+      {
+        "model": "google/gemma-4-31b",
+        "kind": "choice_slot_bias",
+        "class": "peak",
+        "pred_share": 0.9,
+        "target_share": 0.4,
+        "delta": 0.5,
+        "p_value": 0.0033554432000000058,
+        "family": "landform_class",
+        "detail": "[landform_class] choice bias toward 'peak': predicted 90.0% vs target 40.0% (p=3.36e-03)"
+      },
+      {
+        "model": "google/gemma-4-31b",
+        "kind": "dead_class_collapse",
+        "classes": [
+          {
+            "class": "route 2",
+            "support": 5,
+            "predicted_instead": {
+              "route 1": 5
+            }
+          }
+        ],
+        "family": "min_ascent_route",
+        "detail": "[min_ascent_route] 0%-recall collapsed class(es): 'route 2' (0/5)"
+      },
+      {
+        "model": "google/gemma-4-26b-a4b",
+        "kind": "silent_truncation",
+        "count": 3,
+        "rate": 0.05,
+        "detail": "3/60 (5.0%) truncated; completed_acc=0.491 vs overall_acc=0.467"
+      },
+      {
+        "model": "google/gemma-4-26b-a4b",
+        "kind": "dead_class_collapse",
+        "classes": [
+          {
+            "class": "route 2",
+            "support": 5,
+            "predicted_instead": {
+              "route 1": 5
+            }
+          }
+        ],
+        "family": "min_ascent_route",
+        "detail": "[min_ascent_route] 0%-recall collapsed class(es): 'route 2' (0/5)"
+      },
+      {
+        "model": "google/gemma-4-26b-a4b",
+        "kind": "token_cap_risk",
+        "max_tokens": 16384,
+        "p95_output_tokens": 16259.0,
+        "detail": "p95 output_tokens=16259 reached 99% of max_tokens=16384"
+      }
+    ],
+    "runs": [
+      {
+        "model": "anthropic/claude-sonnet-5-5@default",
+        "source": "kbench_claude_sonnet_5_5_default.json",
+        "truncation": {
+          "n": 60,
+          "truncated": 0,
+          "truncation_rate": 0.0,
+          "truncated_parsed": 0,
+          "missing_final_answer": 0,
+          "errors": 0,
+          "overall_acc": 0.7667,
+          "completed_acc": 0.7667,
+          "mae": 31.11,
+          "medae": 13.1,
+          "completed_mae": 31.11,
+          "flags": []
+        },
+        "bias_collapse": {
+          "n": 60,
+          "target_counts": {
+            "closed_depression": 6,
+            "peak": 4,
+            "yes": 5,
+            "no": 5,
+            "route 1": 5,
+            "route 2": 5,
+            "523.8": 1,
+            "546.5": 1,
+            "578.5": 1,
+            "481.9": 1,
+            "856.2": 1,
+            "728.2": 1,
+            "642.1": 1,
+            "637.0": 1,
+            "570.6": 1,
+            "524.7": 1,
+            "a-b": 5,
+            "c-d": 5,
+            "w": 1,
+            "n": 2,
+            "sw": 2,
+            "nw": 1,
+            "se": 2,
+            "s": 1,
+            "ne": 1
+          },
+          "pred_counts": {
+            "closed_depression": 2,
+            "valley": 2,
+            "peak": 6,
+            "no": 7,
+            "yes": 3,
+            "route 1": 5,
+            "route 2": 5,
+            "520.0": 2,
+            "590.0": 1,
+            "471.0": 1,
+            "850.0": 1,
+            "760.0": 1,
+            "620.0": 1,
+            "640.0": 1,
+            "390.0": 1,
+            "510.0": 1,
+            "a-b": 6,
+            "c-d": 4,
+            "sw": 3,
+            "n": 2,
+            "nw": 1,
+            "se": 3,
+            "ne": 1
+          },
+          "overpredicted": [],
+          "collapsed_classes": [],
+          "flags": []
+        },
+        "hygiene": {
+          "max_tokens": 16384.0,
+          "response_models": {
+            "claude-sonnet-5-5@default": 60
+          },
+          "lossy_images": 0,
+          "total_cost_usd": 0.58583,
+          "wasted_cost_usd": 0,
+          "wasted_share": 0.0,
+          "flags": []
+        }
+      },
+      {
+        "model": "anthropic/claude-haiku-5-5",
+        "source": "kbench_claude_haiku_5_5.json",
+        "truncation": {
+          "n": 60,
+          "truncated": 0,
+          "truncation_rate": 0.0,
+          "truncated_parsed": 0,
+          "missing_final_answer": 0,
+          "errors": 0,
+          "overall_acc": 0.55,
+          "completed_acc": 0.55,
+          "mae": 34.17,
+          "medae": 24.3,
+          "completed_mae": 34.17,
+          "flags": []
+        },
+        "bias_collapse": {
+          "n": 60,
+          "target_counts": {
+            "closed_depression": 6,
+            "peak": 4,
+            "yes": 5,
+            "no": 5,
+            "route 1": 5,
+            "route 2": 5,
+            "523.8": 1,
+            "546.5": 1,
+            "578.5": 1,
+            "481.9": 1,
+            "856.2": 1,
+            "728.2": 1,
+            "642.1": 1,
+            "637.0": 1,
+            "570.6": 1,
+            "524.7": 1,
+            "a-b": 5,
+            "c-d": 5,
+            "w": 1,
+            "n": 2,
+            "sw": 2,
+            "nw": 1,
+            "se": 2,
+            "s": 1,
+            "ne": 1
+          },
+          "pred_counts": {
+            "peak": 9,
+            "closed_depression": 1,
+            "no": 6,
+            "yes": 4,
+            "route 1": 5,
+            "route 2": 5,
+            "540.0": 1,
+            "520.0": 1,
+            "620.0": 2,
+            "471.0": 1,
+            "860.0": 1,
+            "790.0": 1,
+            "640.0": 1,
+            "460.0": 1,
+            "570.0": 1,
+            "a-b": 6,
+            "c-d": 4,
+            "sw": 4,
+            "se": 5,
+            "nw": 1
+          },
+          "overpredicted": [
+            {
+              "class": "peak",
+              "pred_share": 0.9,
+              "target_share": 0.4,
+              "delta": 0.5,
+              "p_value": 0.0033554432000000058,
+              "family": "landform_class"
+            }
+          ],
+          "collapsed_classes": [],
+          "flags": [
+            {
+              "kind": "choice_slot_bias",
+              "class": "peak",
+              "pred_share": 0.9,
+              "target_share": 0.4,
+              "delta": 0.5,
+              "p_value": 0.0033554432000000058,
+              "family": "landform_class",
+              "detail": "[landform_class] choice bias toward 'peak': predicted 90.0% vs target 40.0% (p=3.36e-03)"
+            }
+          ]
+        },
+        "hygiene": {
+          "max_tokens": 16384.0,
+          "response_models": {
+            "claude-haiku-5-5": 60
+          },
+          "lossy_images": 0,
+          "total_cost_usd": 0.037116,
+          "wasted_cost_usd": 0,
+          "wasted_share": 0.0,
+          "flags": []
+        }
+      },
+      {
+        "model": "google/gemma-4-31b",
+        "source": "kbench_gemma_4_31b_it.json",
+        "truncation": {
+          "n": 60,
+          "truncated": 0,
+          "truncation_rate": 0.0,
+          "truncated_parsed": 0,
+          "missing_final_answer": 0,
+          "errors": 0,
+          "overall_acc": 0.4667,
+          "completed_acc": 0.4667,
+          "mae": 54.85,
+          "medae": 46.6,
+          "completed_mae": 54.85,
+          "flags": []
+        },
+        "bias_collapse": {
+          "n": 60,
+          "target_counts": {
+            "closed_depression": 6,
+            "peak": 4,
+            "yes": 5,
+            "no": 5,
+            "route 1": 5,
+            "route 2": 5,
+            "523.8": 1,
+            "546.5": 1,
+            "578.5": 1,
+            "481.9": 1,
+            "856.2": 1,
+            "728.2": 1,
+            "642.1": 1,
+            "637.0": 1,
+            "570.6": 1,
+            "524.7": 1,
+            "a-b": 5,
+            "c-d": 5,
+            "w": 1,
+            "n": 2,
+            "sw": 2,
+            "nw": 1,
+            "se": 2,
+            "s": 1,
+            "ne": 1
+          },
+          "pred_counts": {
+            "peak": 9,
+            "closed_depression": 1,
+            "yes": 7,
+            "no": 3,
+            "route 2": 4,
+            "route 1": 6,
+            "520.0": 1,
+            "480.0": 1,
+            "700.0": 2,
+            "460.0": 2,
+            "780.0": 1,
+            "760.0": 1,
+            "660.0": 1,
+            "560.0": 1,
+            "a-b": 5,
+            "c-d": 5,
+            "se": 1,
+            "n": 1,
+            "ne": 2,
+            "sw": 1,
+            "nw": 1,
+            "s": 2,
+            "e": 2
+          },
+          "overpredicted": [
+            {
+              "class": "peak",
+              "pred_share": 0.9,
+              "target_share": 0.4,
+              "delta": 0.5,
+              "p_value": 0.0033554432000000058,
+              "family": "landform_class"
+            }
+          ],
+          "collapsed_classes": [
+            {
+              "class": "route 2",
+              "support": 5,
+              "predicted_instead": {
+                "route 1": 5
+              }
+            }
+          ],
+          "flags": [
+            {
+              "kind": "choice_slot_bias",
+              "class": "peak",
+              "pred_share": 0.9,
+              "target_share": 0.4,
+              "delta": 0.5,
+              "p_value": 0.0033554432000000058,
+              "family": "landform_class",
+              "detail": "[landform_class] choice bias toward 'peak': predicted 90.0% vs target 40.0% (p=3.36e-03)"
+            },
+            {
+              "kind": "dead_class_collapse",
+              "classes": [
+                {
+                  "class": "route 2",
+                  "support": 5,
+                  "predicted_instead": {
+                    "route 1": 5
+                  }
+                }
+              ],
+              "family": "min_ascent_route",
+              "detail": "[min_ascent_route] 0%-recall collapsed class(es): 'route 2' (0/5)"
+            }
+          ]
+        },
+        "hygiene": {
+          "max_tokens": 16384.0,
+          "response_models": {
+            "gemma-4-31b": 60
+          },
+          "lossy_images": 0,
+          "total_cost_usd": 0.096193,
+          "wasted_cost_usd": 0,
+          "wasted_share": 0.0,
+          "flags": []
+        }
+      },
+      {
+        "model": "google/gemma-4-26b-a4b",
+        "source": "kbench_gemma_4_26b_a4b_it.json",
+        "truncation": {
+          "n": 60,
+          "truncated": 3,
+          "truncation_rate": 0.05,
+          "truncated_parsed": 0,
+          "missing_final_answer": 0,
+          "errors": 0,
+          "overall_acc": 0.4667,
+          "completed_acc": 0.4912,
+          "mae": 52.6625,
+          "medae": 33.4,
+          "completed_mae": 52.6625,
+          "flags": [
+            {
+              "kind": "silent_truncation",
+              "count": 3,
+              "rate": 0.05,
+              "detail": "3/60 (5.0%) truncated; completed_acc=0.491 vs overall_acc=0.467"
+            }
+          ]
+        },
+        "bias_collapse": {
+          "n": 57,
+          "target_counts": {
+            "closed_depression": 6,
+            "peak": 4,
+            "yes": 5,
+            "no": 5,
+            "route 1": 5,
+            "route 2": 5,
+            "523.8": 1,
+            "546.5": 1,
+            "578.5": 1,
+            "856.2": 1,
+            "728.2": 1,
+            "642.1": 1,
+            "637.0": 1,
+            "570.6": 1,
+            "a-b": 5,
+            "c-d": 5,
+            "n": 2,
+            "sw": 2,
+            "nw": 1,
+            "se": 2,
+            "s": 1,
+            "ne": 1
+          },
+          "pred_counts": {
+            "peak": 7,
+            "closed_depression": 3,
+            "yes": 8,
+            "no": 2,
+            "route 2": 4,
+            "route 1": 6,
+            "580.0": 1,
+            "520.0": 1,
+            "620.0": 1,
+            "890.0": 1,
+            "750.0": 1,
+            "660.0": 1,
+            "670.0": 1,
+            "380.0": 1,
+            "a-b": 4,
+            "c-d": 6,
+            "sw": 3,
+            "ne": 2,
+            "nw": 1,
+            "s": 1,
+            "e": 1,
+            "se": 1
+          },
+          "overpredicted": [],
+          "collapsed_classes": [
+            {
+              "class": "route 2",
+              "support": 5,
+              "predicted_instead": {
+                "route 1": 5
+              }
+            }
+          ],
+          "flags": [
+            {
+              "kind": "dead_class_collapse",
+              "classes": [
+                {
+                  "class": "route 2",
+                  "support": 5,
+                  "predicted_instead": {
+                    "route 1": 5
+                  }
+                }
+              ],
+              "family": "min_ascent_route",
+              "detail": "[min_ascent_route] 0%-recall collapsed class(es): 'route 2' (0/5)"
+            }
+          ]
+        },
+        "hygiene": {
+          "max_tokens": 16384.0,
+          "response_models": {
+            "gemma-4-26b-a4b": 60
+          },
+          "lossy_images": 0,
+          "total_cost_usd": 0.23905,
+          "wasted_cost_usd": 0.029633,
+          "wasted_share": 0.124,
+          "flags": [
+            {
+              "kind": "token_cap_risk",
+              "max_tokens": 16384,
+              "p95_output_tokens": 16259.0,
+              "detail": "p95 output_tokens=16259 reached 99% of max_tokens=16384"
+            }
+          ]
+        }
+      }
+    ],
+    "suspect_targets": []
+  },
+  "manual_verification": {
+    "pe_m_003": "verified_gt_accurate_570_6ft_plateau_above_500ft_index_and_520_540_560_contours_all_4_models_skipped_100ft_band"
+  }
+}
